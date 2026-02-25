@@ -1,10 +1,4 @@
-﻿# PortfolioActivity
+# PortfolioActivity
 
-# Portfolio Activity
-
-This is my web portfolio project for Web Systems.
-
-## Features
-- HTML
-- CSS
-- Responsive Design
+This is my GitHub portfolio for Web Systems. 
+It includes HTML, CSS, and JavaScript exercises and projects.
